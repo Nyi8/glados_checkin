@@ -2,7 +2,7 @@
   "base_time": "09:00",
   "min_offset_minutes": 0,
   "max_offset_minutes": 90,
-  "next_offset_minutes": 6,
-  "next_run_at": "2026-12-16T09:06:00+08:00",
-  "cron": "6 1 16 12 *"
+  "next_offset_minutes": 34,
+  "next_run_at": "2026-12-17T09:34:00+08:00",
+  "cron": "34 1 17 12 *"
 }
